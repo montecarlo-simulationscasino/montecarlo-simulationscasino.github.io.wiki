@@ -1,1 +1,2 @@
-Welcome to the montecarlo-simulationscasino.github.io wiki!
+# Inhalt
+* [Konfiguration](Konfiguration)
